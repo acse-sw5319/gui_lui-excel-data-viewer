@@ -1,0 +1,5 @@
+{
+  "name": "GUI/LUI Excel Data Viewer",
+  "description": "A visualizer for conversational AI test data from Excel, featuring conversation flow and text evolution diffing.",
+  "requestFramePermissions": []
+}
